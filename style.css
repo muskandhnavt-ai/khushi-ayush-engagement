@@ -1,0 +1,1421 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#fff8fb;
+color:#444;
+overflow-x:hidden;
+
+}
+
+/* =========================
+BACKGROUND
+========================= */
+
+.bg-blur{
+
+position:fixed;
+width:450px;
+height:450px;
+border-radius:50%;
+filter:blur(120px);
+opacity:.45;
+z-index:-3;
+
+}
+
+.blur1{
+
+background:#ffb6cf;
+top:-150px;
+left:-150px;
+
+}
+
+.blur2{
+
+background:#ffd9e9;
+right:-150px;
+bottom:-150px;
+
+}
+
+/* =========================
+FLORAL CORNERS
+========================= */
+
+.corner{
+
+position:fixed;
+width:220px;
+height:220px;
+background-size:contain;
+background-repeat:no-repeat;
+pointer-events:none;
+z-index:-1;
+
+}
+
+.top-left{
+top:0;
+left:0;
+background-image:url("images/top-left.png");
+}
+
+.top-right{
+top:0;
+right:0;
+background-image:url("images/top-right.png");
+}
+
+.bottom-left{
+bottom:0;
+left:0;
+background-image:url("images/bottom-left.png");
+}
+
+.bottom-right{
+bottom:0;
+right:0;
+background-image:url("images/bottom-right.png");
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero{
+
+min-height:100vh;
+max-height:100vh;
+text-align:center;
+position:relative;
+overflow:hidden;
+
+}
+
+.hero-content{
+    position:absolute;
+    top:60px;
+    bottom:60px;
+    left:20px;
+    right:20px;
+    margin:0 auto;
+    max-width:850px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+    text-align:center;
+}
+
+.hero-bottom-group{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100%;
+}
+
+/* Elements that fade/sink/blur into the fixed background as they
+   scroll past the top of the viewport (see script.js) */
+.fade-scroll{
+    will-change:opacity, transform, filter;
+}
+
+@media (prefers-reduced-motion: reduce){
+    .fade-scroll{
+        opacity:1 !important;
+        transform:none !important;
+        filter:none !important;
+    }
+}
+
+.family{
+    width:130%;
+    text-align:center;
+    font-size:24px;
+    color:#c2185b;
+    margin-top:70px;
+}
+.hero h1{
+
+font-size:92px;
+font-family:'Cinzel',serif;
+line-height:1.1;
+color:#d81b60;
+margin-top:6px;
+
+}
+
+.hero h1 span{
+
+font-size:60px;
+color:#ff7ea8;
+
+}
+
+.hero-bottom-group .ring-divider{
+
+width:130px;
+margin:18px auto;
+display:block;
+
+}
+
+.engagement{
+
+font-size:28px;
+letter-spacing:5px;
+text-transform:uppercase;
+color:#555;
+margin-top:14px;
+
+}
+
+.hero-message{
+
+max-width:700px;
+margin:25px auto;
+font-size:20px;
+line-height:1.8;
+
+}
+
+.date-box{
+
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+
+}
+
+.date-card{
+
+background:rgba(255,255,255,.65);
+backdrop-filter:blur(15px);
+padding:25px 35px;
+border-radius:22px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.date-card h5{
+
+font-size:14px;
+color:#d81b60;
+letter-spacing:2px;
+
+}
+
+.date-card p{
+
+margin-top:10px;
+font-size:18px;
+
+}
+
+.scroll-text{
+    width:100%;
+    text-align:center;
+    margin-top:0;
+    font-size:18px;
+    color:#d81b60;
+    display:block;
+    animation:float 2s ease-in-out infinite;
+}
+
+@keyframes float{
+
+50%{
+transform:translateY(10px);
+}
+
+}
+
+/* =========================
+COUPLE
+========================= */
+
+.couple{
+
+padding:120px 20px;
+text-align:center;
+
+}
+
+.couple h2{
+
+font-size:52px;
+font-family:'Great Vibes',cursive;
+color:#d81b60;
+
+}
+
+.divider{
+
+width:220px;
+margin:25px auto 60px;
+display:block;
+
+}
+
+.couple-box{
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:70px;
+flex-wrap:wrap;
+
+}
+
+.person img{
+
+width:270px;
+height:340px;
+object-fit:cover;
+border-radius:30px;
+box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+}
+
+.person h3{
+
+margin-top:22px;
+font-size:34px;
+font-family:'Cinzel',serif;
+
+}
+
+.person p{
+
+margin-top:8px;
+color:#777;
+
+}
+
+.heart{
+
+font-size:60px;
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:60px;
+
+}
+
+.family{
+
+font-size:18px;
+
+}
+
+.hero-content{
+top:40px;
+bottom:40px;
+left:16px;
+right:16px;
+}
+
+.hero-bottom-group .ring-divider{
+width:90px;
+margin:10px auto;
+}
+
+.engagement{
+font-size:20px;
+letter-spacing:3px;
+margin-top:8px;
+}
+
+.hero h1{
+margin-top:2px;
+}
+
+.scroll-text{
+font-size:15px;
+}
+
+.hero-message{
+
+font-size:17px;
+
+}
+
+.couple h2{
+
+font-size:40px;
+
+}
+
+.person img{
+
+width:220px;
+height:290px;
+
+}
+
+}#mainPage{
+display:none;
+position:relative;
+}
+
+/* =========================
+   SCROLLING BACKGROUND LAYERS
+   Video, then page2-bg image, then page3-bg image — stacked one
+   after another so the background itself scrolls along with the
+   page content instead of staying fixed. Heights/positions of the
+   three layers are calculated in JS (see script.js) to evenly
+   divide the full scrollable height of #mainPage.
+========================= */
+
+.scroll-bg{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:-2;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.scroll-bg-layer{
+    position:absolute;
+    left:0;
+    width:100%;
+    opacity:.5;
+    background-size:100% auto;   /* full width, natural aspect ratio — no crop/zoom */
+    background-position:top center;
+    background-repeat:repeat-y;  /* tiles the image downward as many times as needed */
+}
+
+.bg-layer-video{
+    opacity:1;
+    overflow:hidden;
+}
+
+.bg-layer-video video{
+    position:absolute;
+    left:0;
+    width:100%;
+    height:auto;      /* natural aspect ratio — no crop/zoom */
+    display:block;
+    opacity:.5;
+}
+
+.bg-layer-page2{
+    background-image:url("images/page2-bg.jpg");
+}
+
+.bg-layer-page3{
+    background-image:url("images/page3-bg.jpg");
+}
+
+.bg-layer-page4{
+    background-image:url("images/page4-bg.jpg");
+}
+
+.bg-layer-page5{
+    background-image:url("images/page5-bg.jpg");
+}
+
+.bg-layer-page6{
+    background-image:url("images/page6-bg.jpg");
+}
+
+/* Last layer: sized/zoomed to exactly fill whatever space is left over,
+   instead of staying at natural size like the layers before it. */
+.bg-layer-fill{
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center center;
+}
+
+/* =========================
+INVITATION
+========================= */
+
+.invitation{
+    padding:120px 20px;
+    display:flex;
+    justify-content:center;
+}
+
+.invite-card{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(18px);
+    border-radius:30px;
+    padding:60px 40px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+.invite-card h5{
+    color:#d81b60;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.invite-card h2{
+    font-size:54px;
+    font-family:'Great Vibes',cursive;
+    color:#d81b60;
+    margin-bottom:20px;
+}
+
+.invite-text,
+.invite-footer{
+    font-size:19px;
+    line-height:1.9;
+    color:#555;
+    max-width:700px;
+    margin:20px auto;
+}
+
+.couple-name{
+    font-size:60px;
+    font-family:'Cinzel',serif;
+    color:#c2185b;
+    margin:35px 0;
+}
+
+.couple-name span{
+    color:#ff7ea8;
+}
+
+/* =========================
+EVENT DETAILS
+========================= */
+
+.event-details{
+    padding:120px 20px;
+    text-align:center;
+}
+
+.event-details h2{
+    font-size:48px;
+    font-family:'Great Vibes',cursive;
+    color:#d81b60;
+}
+
+.details-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+    max-width:1100px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.detail-card{
+    background:white;
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.detail-card:hover{
+    transform:translateY(-10px);
+}
+
+.detail-card h4{
+    color:#d81b60;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.detail-card p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.detail-card small{
+    color:#777;
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.invite-card{
+    padding:40px 25px;
+}
+
+.invite-card h2{
+    font-size:42px;
+}
+
+.couple-name{
+    font-size:42px;
+}
+
+.invite-text,
+.invite-footer{
+    font-size:17px;
+}
+
+.event-details h2{
+    font-size:40px;
+}
+
+}/* =========================
+VENUE
+========================= */
+
+.venue{
+
+padding:120px 20px;
+text-align:center;
+
+}
+
+.venue h2{
+
+font-size:52px;
+font-family:'Great Vibes',cursive;
+color:#d81b60;
+margin-bottom:20px;
+
+}
+
+.venue-card{
+
+max-width:700px;
+margin:40px auto;
+
+background:rgba(255,255,255,.8);
+
+backdrop-filter:blur(15px);
+
+padding:45px;
+
+border-radius:30px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+}
+
+.venue-card h3{
+
+font-size:30px;
+margin-bottom:20px;
+color:#d81b60;
+
+}
+
+.venue-card p{
+
+font-size:20px;
+line-height:2;
+
+color:#555;
+
+margin-bottom:35px;
+
+}
+
+.map-btn{
+
+display:inline-block;
+
+padding:16px 34px;
+
+background:#d81b60;
+
+color:#fff;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.map-btn:hover{
+
+background:#b8134c;
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 35px rgba(216,27,96,.3);
+
+}.venue-note{
+
+margin-top:25px;
+
+font-size:18px;
+
+font-style:italic;
+
+color:#d81b60;
+
+line-height:1.8;
+
+}
+/* =========================
+   SCROLL REVEAL ANIMATIONS
+========================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1);
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.reveal-item{
+    opacity:0;
+    transform:translateY(35px);
+    transition:opacity .7s ease, transform .7s ease;
+}
+
+.reveal.active .reveal-item{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.reveal.active .reveal-item:nth-child(1){ transition-delay:.05s; }
+.reveal.active .reveal-item:nth-child(2){ transition-delay:.15s; }
+.reveal.active .reveal-item:nth-child(3){ transition-delay:.25s; }
+.reveal.active .reveal-item:nth-child(4){ transition-delay:.35s; }
+.reveal.active .reveal-item:nth-child(5){ transition-delay:.45s; }
+.reveal.active .reveal-item:nth-child(6){ transition-delay:.55s; }
+
+@media (prefers-reduced-motion: reduce){
+    .reveal, .reveal-item{
+        opacity:1 !important;
+        transform:none !important;
+        transition:none !important;
+    }
+}
+
+/* =========================
+   FALLING PETALS (ambient)
+========================= */
+
+.petals{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:2;
+}
+
+.petal{
+    position:absolute;
+    top:-40px;
+    font-size:18px;
+    color:#ff9ec4;
+    opacity:.65;
+    animation-name:petal-fall;
+    animation-timing-function:linear;
+    animation-iteration-count:1;
+    will-change:transform, opacity;
+}
+
+@keyframes petal-fall{
+    0%{
+        transform:translateY(0) translateX(0) rotate(0deg);
+        opacity:0;
+    }
+    10%{
+        opacity:.7;
+    }
+    100%{
+        transform:translateY(110vh) translateX(var(--drift,40px)) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .petals{ display:none; }
+}
+
+/* =========================
+   FLOATING MUSIC BUTTON
+========================= */
+
+.music-btn{
+    position:fixed;
+    bottom:28px;
+    right:28px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    background:linear-gradient(135deg,#d81b60,#ff7ea8);
+    box-shadow:0 10px 30px rgba(216,27,96,.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    z-index:999;
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.music-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 14px 36px rgba(216,27,96,.5);
+}
+
+.music-btn:focus-visible{
+    outline:3px solid #ffd2e4;
+    outline-offset:3px;
+}
+
+.music-btn::before{
+    content:"";
+    position:absolute;
+    inset:-8px;
+    border-radius:50%;
+    border:2px solid rgba(216,27,96,.35);
+    opacity:0;
+    transform:scale(.8);
+}
+
+.music-btn.playing::before{
+    animation:music-pulse 1.8s ease-out infinite;
+}
+
+@keyframes music-pulse{
+    0%{ opacity:.6; transform:scale(.85); }
+    100%{ opacity:0; transform:scale(1.35); }
+}
+
+.music-disc{
+    display:inline-block;
+    animation:disc-spin 3.5s linear infinite;
+    animation-play-state:paused;
+}
+
+.music-btn.playing .music-disc{
+    animation-play-state:running;
+}
+
+@keyframes disc-spin{
+    100%{ transform:rotate(360deg); }
+}
+
+@media(max-width:768px){
+    .music-btn{
+        width:52px;
+        height:52px;
+        bottom:18px;
+        right:18px;
+        font-size:20px;
+    }
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    padding:120px 20px;
+    text-align:center;
+    position:relative;
+    z-index:1;
+}
+
+.gallery h2{
+    font-size:52px;
+    font-family:'Great Vibes',cursive;
+    color:#d81b60;
+}
+
+.gallery-sub{
+    letter-spacing:4px;
+    text-transform:uppercase;
+    font-size:13px;
+    color:#c2185b;
+    margin-top:-10px;
+}
+
+.gallery-grid{
+    max-width:1100px;
+    margin:60px auto 0;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.gallery-item{
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+    aspect-ratio:1/1;
+    background:#ffe4ee;
+    cursor:pointer;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform .5s ease, filter .5s ease;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+@media(max-width:768px){
+    .gallery h2{ font-size:40px; }
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:14px;
+    }
+}
+
+/* =========================
+   LIGHTBOX
+========================= */
+
+.lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(20,10,15,.92);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:2000;
+    padding:30px;
+}
+
+.lightbox.active{
+    display:flex;
+}
+
+.lightbox img{
+    max-width:90vw;
+    max-height:85vh;
+    border-radius:14px;
+    box-shadow:0 20px 60px rgba(0,0,0,.5);
+    animation:lightbox-pop .3s ease;
+}
+
+@keyframes lightbox-pop{
+    from{ transform:scale(.92); opacity:0; }
+    to{ transform:scale(1); opacity:1; }
+}
+
+.lightbox-close,
+.lightbox-nav{
+    position:absolute;
+    background:rgba(255,255,255,.15);
+    border:none;
+    color:#fff;
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    font-size:26px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:background .3s ease, transform .3s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover{
+    background:rgba(255,255,255,.3);
+    transform:scale(1.08);
+}
+
+.lightbox-close{
+    top:24px;
+    right:24px;
+}
+
+.lightbox-prev{
+    left:24px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.lightbox-next{
+    right:24px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+@media(max-width:768px){
+    .lightbox-close{ top:14px; right:14px; width:40px; height:40px; font-size:20px; }
+    .lightbox-prev{ left:10px; width:40px; height:40px; font-size:20px; }
+    .lightbox-next{ right:10px; width:40px; height:40px; font-size:20px; }
+}
+
+/* =========================
+   FINAL POLISH
+========================= */
+
+section{
+    position:relative;
+    z-index:1;
+}
+
+a, button{
+    -webkit-tap-highlight-color:transparent;
+}
+
+a:focus-visible,
+button:focus-visible{
+    outline:3px solid #ffd2e4;
+    outline-offset:3px;
+}
+
+.detail-card,
+.venue-card,
+.invite-card,
+.person img,
+.gallery-item{
+    transition:transform .4s ease, box-shadow .4s ease;
+}
+
+.person img:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 55px rgba(0,0,0,.18);
+}
+
+::selection{
+    background:#ffd2e4;
+    color:#a3134f;
+}
+
+/* =========================
+   FULL-SCREEN INVITATION ENVELOPE
+   (Ganesh + Mantra + Ceremony details all
+   live INSIDE one big envelope card)
+========================= */
+
+.intro-backdrop{
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle at 50% 15%, #ffe3ee, #ffc9dd 85%);
+    z-index:9997;
+    transition:opacity .5s ease;
+}
+
+.intro-backdrop.hide{
+    opacity:0;
+    pointer-events:none;
+}
+
+.intro-screen{
+    position:fixed;
+    inset:14px;
+    background:linear-gradient(160deg, #ffe3cf 0%, #ffd7ea 55%, #ffc3de 100%);
+    border-radius:14px;
+    box-shadow:0 30px 70px rgba(120,50,40,.32), 0 0 0 1px rgba(212,175,55,.4);
+    z-index:9998;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.intro-screen.hide{
+    transition:opacity .5s ease;
+    opacity:0;
+    pointer-events:none;
+}
+
+/* Floral lace texture running the full height of both edges,
+   like the laser-cut border of a real invitation envelope */
+.lace-edge{
+    position:absolute;
+    top:0;
+    bottom:0;
+    width:17%;
+    background-image:
+        radial-gradient(circle at 30% 12%, #ffdcea 0 13px, transparent 14px),
+        radial-gradient(circle at 68% 32%, #ffdcea 0 10px, transparent 11px),
+        radial-gradient(circle at 25% 55%, #ffdcea 0 12px, transparent 13px),
+        radial-gradient(circle at 65% 78%, #ffdcea 0 10px, transparent 11px),
+        radial-gradient(circle at 30% 98%, #ffdcea 0 13px, transparent 14px);
+    background-size:100% 110px;
+    background-repeat:repeat-y;
+    opacity:.85;
+    z-index:1;
+}
+
+.lace-left{ left:0; }
+.lace-right{ right:0; transform:scaleX(-1); }
+
+/* Rising golden sparkles on the first page — mirror of the falling
+   petals on the second page, but small glowing dots that float
+   upward from the bottom of the card instead of falling down. */
+.sparkles{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.sparkle{
+    position:absolute;
+    bottom:-4%;
+    border-radius:50%;
+    background:radial-gradient(circle, #fffceb 0%, #f6d879 45%, transparent 75%);
+    box-shadow:0 0 6px 2px rgba(244,214,120,.75);
+    opacity:0;
+    animation-name:sparkle-rise;
+    animation-timing-function:ease-in-out;
+    animation-fill-mode:forwards;
+}
+
+@keyframes sparkle-rise{
+    0%{
+        bottom:-4%;
+        opacity:0;
+        transform:translateX(0) scale(.5);
+    }
+    15%{
+        opacity:1;
+    }
+    85%{
+        opacity:.85;
+    }
+    100%{
+        bottom:104%;
+        opacity:0;
+        transform:translateX(var(--drift, 0px)) scale(1.1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .sparkle{ animation:none !important; display:none; }
+}
+
+/* Flower-pot style decorations filling the empty bottom corners
+   of the invitation card (reused from the site's own floral assets).
+   Natural proportions only — no stretching — just a modest size bump,
+   pinned to the true edges so they never meet in the middle. */
+.intro-pot{
+    position:absolute;
+    bottom:0;
+    width:200px;
+    height:auto;
+    z-index:1;
+    opacity:.92;
+    pointer-events:none;
+}
+
+.intro-pot-left{ left:0; }
+.intro-pot-right{ right:0; }
+
+@media(max-width:480px){
+    /* Card is nearly full-width here — a side pot would overlap the
+       centered text, so hide it rather than crowd the content. */
+    .intro-pot{ display:none; }
+}
+
+@media(max-height:700px){
+    .intro-pot{ width:80px; }
+}
+
+/* Toran garland hanging along the top edge of the invitation envelope */
+.intro-toran{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    width:100%;
+    z-index:3;
+    pointer-events:none;
+    filter:drop-shadow(0 6px 12px rgba(120,50,40,.18));
+}
+
+.intro-content{
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    max-width:340px;
+    padding:6vh 15% 5vh;
+    transition:transform .9s cubic-bezier(.6,.05,.3,1), opacity .9s ease;
+}
+
+.intro-content.slide-out{
+    transform:translateX(-130vw);
+    opacity:0;
+}
+
+.intro-ganesh{
+    width:100px;
+    height:auto;
+    filter:drop-shadow(0 10px 16px rgba(216,27,96,.25));
+    animation:ganesh-float 4s ease-in-out infinite;
+}
+
+@keyframes ganesh-float{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-7px); }
+}
+
+.intro-ganesh-title{
+    font-family:'Noto Serif Devanagari',serif;
+    font-size:19px;
+    color:#a3134f;
+    margin-top:4px;
+    letter-spacing:.5px;
+}
+
+.intro-mantra{
+    font-family:'Noto Serif Devanagari',serif;
+    font-size:11.5px;
+    line-height:1.75;
+    color:#a3134f;
+    text-align:center;
+    opacity:.9;
+    margin-top:2px;
+}
+
+.intro-divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    width:100%;
+    margin:10px 0 4px;
+}
+
+.flourish-dot{
+    color:#c9a227;
+    font-size:12px;
+}
+
+.gold-ornament-img{
+    width:110px;
+    height:auto;
+    display:block;
+    margin:6px auto 0;
+    opacity:.9;
+}
+
+.gold-card-sub{
+    font-family:'Great Vibes',cursive;
+    font-size:26px;
+    color:#c2185b;
+    line-height:1;
+    margin-top:2px;
+}
+
+.gold-card-sub span{
+    color:#c9a227;
+    font-family:'Poppins',sans-serif;
+    font-size:16px;
+}
+
+/* Shimmering gold ribbon, full width within the card */
+.gold-ribbon{
+    position:relative;
+    width:100%;
+    margin-top:12px;
+    padding:14px 10px;
+    text-align:center;
+    background:linear-gradient(100deg,#b8924a,#f3dfa2,#d4af37,#f7ecc3,#b8924a);
+    background-size:220% 100%;
+    animation:gold-shimmer 5s linear infinite;
+    box-shadow:0 8px 20px rgba(150,110,30,.3);
+    overflow:hidden;
+}
+
+.gold-ribbon::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.9) 1px, transparent 1.4px);
+    background-size:9px 9px;
+    opacity:.3;
+    mix-blend-mode:overlay;
+}
+
+@keyframes gold-shimmer{
+    0%{ background-position:0% 0%; }
+    100%{ background-position:220% 0%; }
+}
+
+.gold-card-title{
+    position:relative;
+    z-index:1;
+    font-family:'Cinzel',serif;
+    font-size:19px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:#5c1226;
+}
+
+.gold-flourish{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-top:14px;
+}
+
+.flourish-line{
+    width:28px;
+    height:1px;
+    background:#c9a227;
+}
+
+.flourish-ring{
+    width:24px;
+    height:auto;
+    opacity:.95;
+}
+
+/* ---- Open Invitation Button ---- */
+
+.open-invite-btn{
+    position:relative;
+    border:none;
+    cursor:pointer;
+    background:linear-gradient(135deg,#d81b60,#ff7ea8);
+    color:#fff;
+    padding:15px 38px;
+    border-radius:50px;
+    font-family:'Poppins',sans-serif;
+    font-size:15.5px;
+    font-weight:500;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:2px;
+    box-shadow:0 15px 35px rgba(216,27,96,.35);
+    transition:transform .3s ease, box-shadow .3s ease, opacity .5s ease;
+    animation:btn-breathe 2.4s ease-in-out infinite;
+    margin-top:22px;
+}
+
+.open-invite-btn span{
+    font-size:10.5px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    opacity:.85;
+    font-weight:400;
+}
+
+.open-invite-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 45px rgba(216,27,96,.45);
+}
+
+.open-invite-btn:focus-visible{
+    outline:3px solid #ffd2e4;
+    outline-offset:3px;
+}
+
+.open-invite-btn.hidden{
+    opacity:0;
+    pointer-events:none;
+}
+
+.intro-bottom-flower{
+    width:330px;
+    height:auto;
+    margin-top:10px;
+    opacity:.95;
+    pointer-events:none;
+}
+
+@media(max-width:380px){
+    .intro-bottom-flower{ width:100px; margin-top:14px; }
+}
+
+@media(max-height:700px){
+    .intro-bottom-flower{ width:90px; margin-top:10px; }
+}
+
+@keyframes btn-breathe{
+    0%, 100%{ transform:scale(1); }
+    50%{ transform:scale(1.045); }
+}
+
+body.no-scroll{
+    overflow:hidden;
+    height:100vh;
+}
+
+#mainPage.fade-in{
+    display:block;
+    animation:main-fade-in .9s ease forwards;
+}
+
+@keyframes main-fade-in{
+    from{ opacity:0; }
+    to{ opacity:1; }
+}
+
+@media(max-width:380px){
+    .intro-ganesh{ width:86px; }
+    .intro-ganesh-title{ font-size:16px; }
+    .intro-mantra{ font-size:10.5px; }
+    .gold-card-sub{ font-size:22px; }
+    .gold-card-title{ font-size:16px; letter-spacing:2px; }
+    .intro-content{ padding:5vh 12% 4vh; }
+}
+
+@media(max-height:700px){
+    .intro-ganesh{ width:78px; }
+    .intro-ganesh-title{ font-size:15px; }
+    .intro-mantra{ font-size:10px; line-height:1.55; }
+    .gold-card-sub{ font-size:20px; }
+    .gold-card-title{ font-size:15px; }
+    .open-invite-btn{ padding:12px 32px; margin-top:14px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .intro-ganesh,
+    .gold-ribbon,
+    .open-invite-btn{
+        animation:none !important;
+    }
+    .intro-content{
+        transition:opacity .3s ease !important;
+    }
+}
